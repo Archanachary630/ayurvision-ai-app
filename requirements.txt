@@ -5,7 +5,7 @@
 streamlit>=1.28.0
 
 # ── Machine Learning ──────────────────────────────────────────────────────
-tensorflow>=2.13.0        # Deep learning (MobileNetV2)
+tensorflow>=2.16.0        # Deep learning (MobileNetV2)
 # OR use lightweight version for Streamlit Cloud:
 # tensorflow-cpu>=2.13.0
 
@@ -29,3 +29,6 @@ reportlab>=4.0.0          # Professional PDF reports
 # ── Utilities ────────────────────────────────────────────────────────────
 python-dotenv>=1.0.0      # Environment variables (optional)
 icrawler>=0.6.6
+gTTS>=2.5.0
+deep-translator>=1.11.4
+qrcode[pil]>=7.4.2
