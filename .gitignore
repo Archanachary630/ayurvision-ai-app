@@ -1,0 +1,4 @@
+dataset/
+models/training_logs/
+__pycache__/
+*.pyc
